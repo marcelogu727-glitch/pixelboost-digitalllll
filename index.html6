@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>PixelBoost Digital - Design Profissional</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+    --roxo: #6a0dad;
+    --roxo-claro: #9b5de5;
+    --destaque: #00e5ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, var(--roxo), var(--roxo-claro));
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header img {
+    width: 230px;
+    max-width: 90%;
+    margin-bottom: 20px;
+    animation: logoFloat 3s ease-in-out infinite;
+    filter: drop-shadow(0 15px 30px rgba(0,0,0,0.5));
+}
+
+header h1 {
+    font-size: 2.6em;
+    animation: fadeUp 1.2s ease forwards;
+}
+
+header p {
+    color: #e0c3fc;
+    font-size: 1.2em;
+    animation: fadeUp 1.6s ease forwards;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* ===== PRICES ===== */
+.prices {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.12);
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    animation: fadeUp 1s ease forwards;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.card h2 {
+    color: #ffd6ff;
+}
+
+.card p {
+    font-size: 1.5em;
+}
+
+/* ===== QR ===== */
+.qr-section {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.qr-section img {
+    width: 230px;
+    background: white;
+    padding: 12px;
+    border-radius: 18px;
+    animation: pulse 2.5s infinite;
+}
+
+/* ===== WHATSAPP ===== */
+.whatsapp {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.whatsapp a {
+    background: #25D366;
+    color: white;
+    padding: 16px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.2em;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.whatsapp a:hover {
+    background: #1ebe5d;
+    transform: scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: rgba(0,0,0,0.35);
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* ===== ANIMAÇÕES ===== */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes logoFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255,255,255,0.6);
+    }
+    70% {
+        box-shadow: 0 0 0 25px rgba(255,255,255,0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(255,255,255,0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="PixelBoost Digital Logo">
+    <h1>PixelBoost Digital</h1>
+    <p>Impulsionando sua marca com design criativo e profissional</p>
+</header>
+
+<section>
+    <h2 style="text-align:center;">💜 Nossos Planos 💜</h2>
+
+    <div class="prices">
+        <div class="card">
+            <h2>1 Design</h2>
+            <p>R$ 20,00</p>
+        </div>
+
+        <div class="card">
+            <h2>2 Designs</h2>
+            <p>R$ 30,00</p>
+        </div>
+
+        <div class="card">
+            <h2>5 Designs</h2>
+            <p>R$ 50,00</p>
+        </div>
+
+        <div class="card">
+            <h2>10 Designs</h2>
+            <p>R$ 100,00</p>
+        </div>
+    </div>
+
+    <div class="qr-section">
+        <h2>📲 Pagamento via QR Code</h2>
+        <p>Escaneie para pagar</p>
+        <img src="qrcode.png" alt="QR Code Pagamento">
+    </div>
+
+    <div class="whatsapp">
+        <h2>✏️ Após pagar, fale conosco</h2>
+        <p>Envie os detalhes do seu design pelo WhatsApp</p>
+
+        <!-- TROQUE PELO SEU NÚMERO -->
+        <a href="https://wa.me/556792669409?text=Oi,%20já%20paguei%20e%20quero%20adicionar%20essas%20informações%20no%20meu%20design:" target="_blank">
+            Enviar mensagem no WhatsApp
+        </a>
+    </div>
+</section>
+
+<footer>
+    © 2026 PixelBoost Digital • Todos os direitos reservados
+</footer>
+
+</body>
+</html>
